@@ -1,0 +1,10 @@
+/* ACCENT COLOUR. To revert: delete this file and the <link href="accent.css"> line in each page. */
+:root{--accent:#d4540a;--accent-text:#ff8a3d}
+::selection{background:var(--accent);color:var(--white)}
+.section-head h2::before{content:"";display:block;width:2.6rem;height:3px;background:var(--accent);margin-bottom:1.1rem}
+.nav a:not(.btn):hover,.nav a[aria-current="page"]{border-bottom-color:var(--accent)}
+.btn-ghost:hover{border-color:var(--accent)}
+.service-list .more:hover{border-color:var(--accent)}
+.code{color:var(--accent-text)}
+.tagline i,.loader-words i{background:var(--accent);opacity:.8}
+input:focus,select:focus,textarea:focus{border-color:var(--accent)}

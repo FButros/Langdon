@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- =====================================================================
+  LANGDON SECURITY STRATEGIES AND TRAINING
+  EDITING NOTES
+  1. Every detail you need to replace is wrapped in [square brackets].
+     Search this file for "[" to find them all.
+  2. LOGO: put your real logo files in an "assets" folder next to this file:
+       assets/langdon-mark.png             (the mark only, cropped tight, transparent background)
+       assets/langdon-logo-horizontal.png  (mark + wordmark lockup, transparent background)
+       assets/favicon.png, assets/social-share.jpg (1200x630)
+     SVG is even better: change the file extensions below if you have it.
+     Until those files exist, a temporary stand-in shape is shown instead.
+  3. FORM: search for FORM_ENDPOINT to connect the enquiry form.
+===================================================================== -->
+
+<title>Security services and consultancy | Langdon Security Strategies and Training</title>
+<meta name="description" content="Guarding, event security, risk and threat assessment, security planning, operational advice and investigations in Melbourne and across Victoria.">
+<link rel="canonical" href="https://[your-domain.com.au]/services.html">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#08090a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Langdon Security Strategies and Training">
+<meta property="og:description" content="People. Preparation. Protection. Security training and services in Victoria, held to a higher standard.">
+<meta property="og:image" content="https://[your-domain.com.au]/assets/social-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+
+<script>
+  document.documentElement.className = 'js';
+  /* If a real logo file is missing, swap in the temporary stand-in. */
+  window.LG = {
+    swap: function (img) {
+      var t = document.getElementById(img.getAttribute('data-standin'));
+      if (!t) return;
+      img.replaceWith(t.content.cloneNode(true));
+    }
+  };
+</script>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="accent.css">
+
+</head>
+
+<body>
+
+<body>
+
+<!-- Shared steel gradient for the temporary stand-in mark and hero bars -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f5f6"/><stop offset=".4" stop-color="#8e949a"/>
+      <stop offset=".62" stop-color="#dfe2e5"/><stop offset="1" stop-color="#70757b"/>
+    </linearGradient>
+    <linearGradient id="barfill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2e33"/><stop offset=".5" stop-color="#15171a"/><stop offset="1" stop-color="#0b0c0e"/>
+    </linearGradient>
+    <linearGradient id="sheenfill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<!-- TEMPORARY STAND-INS. Shown only while the real logo files are missing from /assets. -->
+<template id="standin-mark">
+  <svg viewBox="0 0 269 270" role="img" aria-label="Langdon (temporary stand-in mark)" fill="url(#steel)">
+    <polygon points="0,270 133,0 161.5,58 57,270"/>
+    <polygon points="75,270 169,79 195,136 129,270"/>
+    <polygon points="135,270 153,233 254,233 269,270"/>
+  </svg>
+</template>
+<template id="standin-lockup">
+  <svg viewBox="0 0 269 270" aria-hidden="true" fill="url(#steel)">
+    <polygon points="0,270 133,0 161.5,58 57,270"/>
+    <polygon points="75,270 169,79 195,136 129,270"/>
+    <polygon points="135,270 153,233 254,233 269,270"/>
+  </svg>
+  <span class="brand-word">Langdon</span>
+</template>
+
+
+
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="Langdon Security Strategies and Training, home">
+      <img src="assets/langdon-logo-horizontal.png" alt="Langdon Security Strategies and Training" height="38" data-standin="standin-lockup" onerror="LG.swap(this)">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="services.html" aria-current="page">Services</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="index.html#standard">The standard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="btn btn-small" href="#contact">Make an enquiry</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ SERVICES ============ -->
+<section class="section rule-top" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Security services.</h2>
+    </div>
+
+    <div class="services-grid" style="grid-template-columns:1fr;max-width:46rem">
+      <div class="service-col">
+                <p class="service-for">We help organisations stay safe, compliant and resilient, without becoming part of the problem.</p>
+        <ul class="service-list">
+          <li><strong>Executive Protection</strong><span>Discreet close protection for the people who can&#x27;t afford a surprise.</span><button type="button" class="more" data-img="assets/services-executive-protection.jpg">Learn more<span class="sr"> about executive protection</span></button>
+            <template><p>Discreet, professional protection for executives, corporate leaders, high-net-worth individuals, public figures, visiting dignitaries and their families. Built around prevention, preparedness, discretion and rapid response, and proportionate to your risk profile.</p><ul class="slant-list"><li><strong>Protective risk assessment:</strong> Your threat environment, travel patterns, public exposure, venues and residences, with a tailored protection plan that&#x27;s reviewed regularly.</li><li><strong>Protective operations:</strong> Close protection by trained, licensed personnel, suited to corporate, social, residential and public settings.</li><li><strong>Advance security:</strong> Pre-visit checks of venues, access, arrival and departure, emergency considerations, with contingency plans for foreseeable disruption.</li><li><strong>Residential and workplace protection:</strong> Security assessments of homes and offices, access control and visitor management advice, and on-site cover where risk warrants it.</li><li><strong>Event and public appearance protection:</strong> Planning for conferences, functions, media and public engagements, coordinated with organisers and existing security teams.</li><li><strong>Threat and incident management:</strong> Assessing suspicious activity, escalation and emergency procedures, liaison with emergency services and police, and post-incident reporting.</li></ul></template></li>
+          <li><strong>Armed Protective Services</strong><span>Licensed, trained, accountable armed protection where the stakes are high.</span><button type="button" class="more" data-img="assets/services-armed-protective.jpg">Learn more<span class="sr"> about armed protective services</span></button>
+            <template><p>Professionally managed security for people, assets, facilities and valuables in environments that need an elevated security presence. Delivered by appropriately licensed, trained and authorised personnel, in line with legislation, regulatory requirements and approved operational plans. Risk-based, discreet and focused on prevention, deterrence, protection and incident response.</p><ul class="slant-list"><li><strong>Armed guarding:</strong> A visible protective presence, access control, site security, patrols, incident response and protection of personnel and property.</li><li><strong>Cash-in-transit (CIT):</strong> Secure transport and handling of cash and valuables between locations, with secure vehicles, trained crews, route and risk assessments and incident-response protocols.</li><li><strong>Asset protection:</strong> Protection of high-value assets, equipment, facilities and critical infrastructure against theft, unauthorised access, damage and other threats.</li></ul></template></li>
+          <li><strong>Physical Site Penetration Testing</strong><span>We try to get in, so someone else can&#x27;t.</span><button type="button" class="more" data-img="assets/services-penetration-testing.jpg">Learn more<span class="sr"> about physical site penetration testing</span></button>
+            <template><p>Authorised, controlled testing of how well your physical security holds up against real attempts to reach facilities, restricted areas, assets or sensitive operations. Conducted under an agreed scope and Rules of Engagement, to find vulnerabilities without needlessly disrupting your operations.</p><ul class="slant-list"><li><strong>Perimeter security assessment:</strong> Fencing, gates, doors, barriers, lighting, signage and other physical controls.</li><li><strong>Access control testing:</strong> Locks, access cards, credentials, visitor procedures, reception controls and other entry mechanisms.</li><li><strong>Unauthorised entry testing:</strong> Controlled attempts to find out whether restricted areas can be reached without authorisation.</li><li><strong>Security personnel assessment:</strong> Guard procedures, challenge protocols, ID checks, patrol effectiveness, escalation and incident response.</li><li><strong>Restricted area testing:</strong> Controls protecting sensitive rooms, equipment, records, critical infrastructure and high-value assets.</li><li><strong>Security technology assessment:</strong> CCTV, alarms, intrusion detection, access-control systems and the monitoring behind them.</li><li><strong>Social engineering assessment:</strong> Where specifically authorised, controlled testing of staff awareness and adherence to procedure.</li><li><strong>After-hours testing:</strong> Controls during reduced staffing or out-of-hours periods, where included in the approved scope.</li><li><strong>Reporting and remediation:</strong> Vulnerabilities, risk ratings, evidence, affected controls and practical recommendations to fix them.</li></ul><p>All testing is performed with documented client authorisation, defined boundaries, agreed Rules of Engagement and appropriate safety controls. It emulates realistic physical threats while maintaining professional standards, confidentiality and operational safety.</p></template></li>
+          <li><strong>Risk and Threat Assessment</strong><span>Know what could hurt you, how likely it is, and what to do first.</span><button type="button" class="more" data-img="assets/services-risk-threat-assessment.jpg">Learn more<span class="sr"> about risk and threat assessment</span></button>
+            <template><p>A structured evaluation of the risks, threats, vulnerabilities and impacts affecting your people, assets, operations and objectives. We assess likelihood and consequence, weigh your existing controls, and give practical recommendations to reduce exposure and build resilience.</p><ul class="slant-list"><li>Identification and assessment of current and emerging threats.</li><li>Evaluation of vulnerabilities, exposure and potential impacts.</li><li>Risk rating and prioritisation by likelihood and consequence.</li><li>Review of existing security, safety and risk controls.</li><li>Identification of control gaps and areas to improve.</li><li>Practical risk mitigation and treatment strategies.</li><li>Clear reporting to support management and operational decisions.</li></ul><p>Every assessment is tailored to your operating environment and objectives, with evidence-based findings and actionable recommendations.</p></template></li>
+          <li><strong>Security Consultancy</strong><span>Independent, practical advice that lines security up with your priorities.</span><button type="button" class="more" data-img="assets/services-security-consultancy.jpg">Learn more<span class="sr"> about security consultancy</span></button>
+            <template><p>Independent, risk-based advice to help you find vulnerabilities, strengthen protective measures and improve security resilience. We work to understand your environment, objectives and risk exposure, then tailor advice to your organisational priorities.</p><ul class="slant-list"><li>Security risk and vulnerability assessments.</li><li>Review and development of security policies, procedures and standards.</li><li>Physical and protective security assessments.</li><li>Security planning and risk mitigation strategies.</li><li>Review of access control, surveillance, alarm and other measures.</li><li>Assessments for sites, facilities, events and operations.</li><li>Security management and governance advice.</li><li>Emergency preparedness and incident response planning.</li><li>Improvement recommendations and implementation support.</li><li>Ongoing security reviews and advisory services.</li></ul><p>Our approach is practical and proportionate, with clear recommendations that reduce risk, strengthen controls and support confident decisions.</p></template></li>
+          <li><strong>Security Planning and Design</strong><span>Build security in early, so it works and doesn&#x27;t cost twice.</span><button type="button" class="more" data-img="assets/services-planning-and-design.jpg">Learn more<span class="sr"> about security planning and design</span></button>
+            <template><p>Integrated, risk-based security solutions tailored to your needs, vulnerabilities and operations. We design for people, processes, technology, physical infrastructure and procedures together, for outcomes that last.</p><ul class="slant-list"><li>Security master planning and strategic advice.</li><li>Security requirements and performance specifications.</li><li>Site and facility security planning.</li><li>Physical and protective security design.</li><li>Access control and perimeter security design.</li><li>CCTV, intrusion detection, intercom and security technology planning.</li><li>Security zoning, access hierarchy and secure-area design.</li><li>Integration of security systems with building and operational requirements.</li><li>Review of architectural, engineering and construction documentation.</li><li>Security design reviews and compliance assessments.</li><li>Tender documentation, technical specifications and contractor requirements.</li><li>Construction-stage design reviews and implementation support.</li><li>Testing, commissioning and handover support.</li></ul><p>Bringing security into planning and design early helps minimise vulnerabilities, make the most of your security investment, and deliver solutions that are practical, proportionate and matched to your risk.</p></template></li>
+        </ul>
+        <a class="btn btn-ghost" href="#contact" data-interest="Security services and consultancy">Request security services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Make an enquiry</h2>
+      <p style="margin-top:1.25rem;color:var(--steel);font-size:1.15rem">Tell us what you need. We reply within <span class="ph">[one business day]</span>.</p>
+      <dl class="details">
+        <div><dt>Phone</dt><dd><a href="tel:[+61400000000]"><span class="ph">[04XX XXX XXX]</span></a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:[email@your-domain.com.au]"><span class="ph">[email@your-domain.com.au]</span></a></dd></div>
+        <div><dt>Location</dt><dd><span class="ph">[Street address, Suburb]</span>, Victoria</dd></div>
+        <div><dt>Hours</dt><dd><span class="ph">[Mon to Fri, 0800 to 1700]</span></dd></div>
+      </dl>
+    </div>
+
+    <!-- FORM_ENDPOINT: paste your form service URL (Formspree, Basin, Netlify, your own) into data-endpoint below. -->
+    <form id="enquiry" novalidate data-endpoint="">
+      <fieldset>
+        <legend>I'm enquiring as</legend>
+        <div class="radios">
+          <label><input type="radio" name="enquirer" value="Individual" checked> An individual</label>
+          <label><input type="radio" name="enquirer" value="Business, venue or event"> A business, venue or event</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="f-name">Full name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+        <span class="err" id="e-name"></span>
+      </div>
+      <div class="field">
+        <label for="f-org">Organisation <span class="opt">(optional)</span></label>
+        <input id="f-org" name="organisation" type="text" autocomplete="organization">
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+        <span class="err" id="e-email"></span>
+      </div>
+      <div class="field">
+        <label for="f-phone">Phone <span class="opt">(optional)</span></label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+      </div>
+      <div class="field field-full">
+        <label for="f-interest">What's this about?</label>
+        <select id="f-interest" name="interest" required aria-describedby="e-interest">
+          <option value="">Choose one</option>
+          <optgroup label="Courses">
+            <option>Certificate II in Security Operations</option>
+            <option>Certificate III in Security Operations</option>
+            <option>LRD approved firearm safety courses</option>
+            <option>Group and workplace training</option>
+          </optgroup>
+          <optgroup label="Security services and consultancy">
+            <option>Security services and consultancy</option>
+            <option>Executive Protection</option>
+            <option>Armed Protective Services</option>
+            <option>Physical Site Penetration Testing</option>
+            <option>Risk and Threat Assessment</option>
+            <option>Security Consultancy</option>
+            <option>Security Planning and Design</option>
+          </optgroup>
+          <option>Something else</option>
+        </select>
+        <span class="err" id="e-interest"></span>
+      </div>
+      <div class="field field-full">
+        <label for="f-msg">Your message</label>
+        <textarea id="f-msg" name="message" required aria-describedby="e-msg"></textarea>
+        <span class="err" id="e-msg"></span>
+      </div>
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+
+      <div class="form-foot">
+        <button class="btn" type="submit">Send enquiry</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-mark"><img src="assets/langdon-mark.png" alt="" width="269" height="270" data-standin="standin-mark" onerror="LG.swap(this)"></div>
+        <p style="margin-top:1.5rem;color:var(--silver)">Langdon Security Strategies and Training</p>
+        <p class="caps" style="margin-top:.6rem;font-size:.68rem">People | Preparation | Protection</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Site</h2>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="index.html#standard">The standard</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#contact">Make an enquiry</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Registration</h2>
+        <div class="legal">
+          <p>ABN <span class="ph">[00 000 000 000]</span></p>
+          <p>Private Security Business Licence No. <span class="ph">[000-000-00S]</span></p>
+          <p>RTO <span class="ph">[number, or partner RTO name and number]</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Langdon Security Strategies and Training. <span class="ph">[Suburb]</span>, Victoria, Australia.</p>
+      <p><a href="#[privacy-policy]">Privacy</a> &nbsp; <a href="#[terms]">Terms</a></p>
+    </div>
+  </div>
+</footer>
+
+<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>
+
+<dialog class="modal" id="more" aria-labelledby="more-t">
+  <button type="button" class="modal-x" data-close aria-label="Close">&times;</button>
+  <img id="more-img" alt="" width="1672" height="941">
+  <h3 id="more-t"></h3>
+  <div id="more-p"></div>
+  <a class="btn" href="#contact" id="more-cta" data-interest="" data-close>Enquire about this</a>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>

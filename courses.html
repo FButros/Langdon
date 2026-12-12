@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- =====================================================================
+  LANGDON SECURITY STRATEGIES AND TRAINING
+  EDITING NOTES
+  1. Every detail you need to replace is wrapped in [square brackets].
+     Search this file for "[" to find them all.
+  2. LOGO: put your real logo files in an "assets" folder next to this file:
+       assets/langdon-mark.png             (the mark only, cropped tight, transparent background)
+       assets/langdon-logo-horizontal.png  (mark + wordmark lockup, transparent background)
+       assets/favicon.png, assets/social-share.jpg (1200x630)
+     SVG is even better: change the file extensions below if you have it.
+     Until those files exist, a temporary stand-in shape is shown instead.
+  3. FORM: search for FORM_ENDPOINT to connect the enquiry form.
+===================================================================== -->
+
+<title>Security courses | Langdon Security Strategies and Training</title>
+<meta name="description" content="Certificate II and III in Security Operations, LRD approved firearm safety courses and group training in Melbourne and across Victoria.">
+<link rel="canonical" href="https://[your-domain.com.au]/courses.html">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#08090a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Langdon Security Strategies and Training">
+<meta property="og:description" content="People. Preparation. Protection. Security training and services in Victoria, held to a higher standard.">
+<meta property="og:image" content="https://[your-domain.com.au]/assets/social-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+
+<script>
+  document.documentElement.className = 'js';
+  /* If a real logo file is missing, swap in the temporary stand-in. */
+  window.LG = {
+    swap: function (img) {
+      var t = document.getElementById(img.getAttribute('data-standin'));
+      if (!t) return;
+      img.replaceWith(t.content.cloneNode(true));
+    }
+  };
+</script>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="accent.css">
+
+</head>
+
+<body>
+
+<body>
+
+<!-- Shared steel gradient for the temporary stand-in mark and hero bars -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f5f6"/><stop offset=".4" stop-color="#8e949a"/>
+      <stop offset=".62" stop-color="#dfe2e5"/><stop offset="1" stop-color="#70757b"/>
+    </linearGradient>
+    <linearGradient id="barfill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2e33"/><stop offset=".5" stop-color="#15171a"/><stop offset="1" stop-color="#0b0c0e"/>
+    </linearGradient>
+    <linearGradient id="sheenfill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<!-- TEMPORARY STAND-INS. Shown only while the real logo files are missing from /assets. -->
+<template id="standin-mark">
+  <svg viewBox="0 0 269 270" role="img" aria-label="Langdon (temporary stand-in mark)" fill="url(#steel)">
+    <polygon points="0,270 133,0 161.5,58 57,270"/>
+    <polygon points="75,270 169,79 195,136 129,270"/>
+    <polygon points="135,270 153,233 254,233 269,270"/>
+  </svg>
+</template>
+<template id="standin-lockup">
+  <svg viewBox="0 0 269 270" aria-hidden="true" fill="url(#steel)">
+    <polygon points="0,270 133,0 161.5,58 57,270"/>
+    <polygon points="75,270 169,79 195,136 129,270"/>
+    <polygon points="135,270 153,233 254,233 269,270"/>
+  </svg>
+  <span class="brand-word">Langdon</span>
+</template>
+
+
+
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="Langdon Security Strategies and Training, home">
+      <img src="assets/langdon-logo-horizontal.png" alt="Langdon Security Strategies and Training" height="38" data-standin="standin-lockup" onerror="LG.swap(this)">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="courses.html" aria-current="page">Courses</a></li>
+        <li><a href="index.html#standard">The standard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="btn btn-small" href="#contact">Make an enquiry</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ COURSES ============ -->
+<!-- To add a course: copy one <article class="course"> block. The data-course value is what appears in the enquiry form.
+     Unit lists were taken from your business plan with small typo fixes. Check them against training.gov.au before publishing. -->
+<section class="section" id="courses">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Courses</h2>
+      <p>In person. Weekday, evening and weekend classes <span class="ph">[confirm]</span>.</p>
+    </div>
+
+    <article class="course">
+      <img class="course-img" src="assets/courses-certificate-ii.jpg" alt="" width="1672" height="941" loading="lazy">
+      <div>
+        <h3>Certificate II in Security Operations <span class="code">CPP20218</span></h3>
+        <p class="course-sum">Entry-level qualification for unarmed security, crowd control and monitoring centre roles.</p>
+        <details class="units">
+          <summary>Units in this course</summary>
+          <ul class="slant-list">
+            <li>CPPSEC2101 Apply effective communication skills to maintain security</li>
+            <li>CPPSEC2102 Apply legal and procedural requirements to work effectively within a security team</li>
+            <li>CPPSEC2103 Apply WHS, emergency response and evacuation procedures to maintain security</li>
+            <li>CPPSEC2104 Apply risk assessment to select and carry out response to security risk situations</li>
+            <li>CPPSEC2105 Provide quality services to a range of security clients</li>
+            <li>CPPSEC2106 Protect self and others using basic defensive techniques</li>
+            <li>CPPSEC2107 Patrol premises to monitor property and maintain security</li>
+            <li>CPPSEC2108 Screen people, personal effects and items to maintain security</li>
+            <li>CPPSEC2109 Monitor and control access and exit of persons and vehicles from premises</li>
+            <li>CPPSEC2110 Monitor and control individual and crowd behaviour to maintain security</li>
+            <li>CPPSEC2111 Apply security procedures to manage intoxicated persons</li>
+            <li>CPPSEC2112 Apply security procedures to remove persons from premises</li>
+            <li>CPPSEC2113 Escort and protect persons and valuables</li>
+            <li>HLTAID011 Provide First Aid</li>
+          </ul>
+        </details>
+      </div>
+      <dl class="facts">
+        <div><dt>Duration</dt><dd><span class="ph">[X weeks]</span></dd></div>
+        <div><dt>Next intake</dt><dd><span class="ph">[Date]</span></dd></div>
+        <div><dt>Price</dt><dd>$1,400</dd></div>
+      </dl>
+      <a class="btn btn-ghost btn-small" href="#contact" data-course="Certificate II in Security Operations">Enquire<span class="sr"> about Certificate II in Security Operations</span></a>
+    </article>
+
+    <article class="course">
+      <img class="course-img" src="assets/courses-certificate-iii.jpg" alt="" width="1672" height="941" loading="lazy">
+      <div>
+        <h3>Certificate III in Security Operations <span class="code">CPP31318</span></h3>
+        <p class="course-sum">For armed security and cash in transit.</p>
+        <details class="units">
+          <summary>Units in this course</summary>
+          <ul class="slant-list">
+            <li>CPPSEC3101 Manage conflict and security risks through negotiation</li>
+            <li>CPPSEC3102 Maintain operational safety and security of work environment</li>
+            <li>CPPSEC3103 Determine and implement response to security risk situation</li>
+            <li>CPPSEC3104 Coordinate monitoring and control of individual and crowd behaviour</li>
+            <li>CPPSEC3105 Coordinate provision of quality security services to clients</li>
+            <li>CPPSEC3106 Gather, organise and present security information and documentation</li>
+            <li>CPPSEC3110 Control persons using batons</li>
+            <li>CPPSEC3111 Restrain persons using handcuffs</li>
+            <li>CPPSEC3114 Control security risk situations using firearms</li>
+            <li>CPPSEC3115 Carry, operate and maintain revolvers for security purposes</li>
+            <li>CPPSEC3116 Carry, operate and maintain semi-automatic pistols for security purposes</li>
+            <li>CPPSEC3118 Inspect and test cash-in-transit security equipment and rectify faults</li>
+            <li>CPPSEC3119 Implement cash-in-transit security procedures</li>
+            <li>CPPSEC3120 Load and unload cash-in-transit in secured and unsecured environments</li>
+            <li>CPPSEC3125 Implement security procedures to protect critical infrastructure and public assets</li>
+            <li>BSBFLM312 Contribute to team effectiveness</li>
+            <li>HLTWHS003 Maintain work health and safety</li>
+          </ul>
+        </details>
+      </div>
+      <dl class="facts">
+        <div><dt>Duration</dt><dd><span class="ph">[X weeks]</span></dd></div>
+        <div><dt>Next intake</dt><dd><span class="ph">[Date]</span></dd></div>
+        <div><dt>Price</dt><dd>$2,600</dd></div>
+      </dl>
+      <a class="btn btn-ghost btn-small" href="#contact" data-course="Certificate III in Security Operations">Enquire<span class="sr"> about Certificate III in Security Operations</span></a>
+    </article>
+
+    <article class="course">
+      <img class="course-img" src="assets/courses-firearm-safety.jpg" alt="" width="1672" height="941" loading="lazy">
+      <div>
+        <h3>LRD approved firearm safety courses</h3>
+        <p class="course-sum">Firearm safety training approved by the Licensing and Regulation Division (LRD). <span class="ph">[Add course details]</span></p>
+      </div>
+      <dl class="facts">
+        <div><dt>Duration</dt><dd><span class="ph">[X hours]</span></dd></div>
+        <div><dt>Next intake</dt><dd><span class="ph">[Date]</span></dd></div>
+        <div><dt>Price</dt><dd><span class="ph">[$000]</span></dd></div>
+      </dl>
+      <a class="btn btn-ghost btn-small" href="#contact" data-course="LRD approved firearm safety courses">Enquire<span class="sr"> about LRD approved firearm safety courses</span></a>
+    </article>
+
+    <article class="course">
+      <img class="course-img" src="assets/courses-group-training.jpg" alt="" width="1672" height="941" loading="lazy">
+      <div>
+        <h3>Group and workplace training </h3>
+        <p class="course-sum">Built around your site and your people.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Duration</dt><dd>Tailored</dd></div>
+        <div><dt>Dates</dt><dd>By arrangement</dd></div>
+        <div><dt>Price</dt><dd>Quoted</dd></div>
+      </dl>
+      <a class="btn btn-ghost btn-small" href="#contact" data-course="Group and workplace training">Enquire<span class="sr"> about group and workplace training</span></a>
+    </article>
+
+    <p class="course-note">Nationally recognised training is delivered <span class="ph">[by Langdon, RTO No. 00000 / in partnership with RTO name, No. 00000]</span>. Payment plans and Certificate II + III packages are available <span class="ph">[confirm]</span>.</p>
+  </div>
+</section>
+
+<!-- ============ HOW TRAINING WORKS ============ -->
+<section class="section rule-top" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How training works</h2>
+      <p>Five stages. No surprises.</p>
+    </div>
+
+    <ol class="steps">
+      <li class="step"><div>
+        <h3>Talk to us first</h3>
+        <p>We cover eligibility and what the course demands. If it's not the right fit, we'll say so.</p>
+      </div></li>
+      <li class="step"><div>
+        <h3>Enrol and prepare</h3>
+        <p>You'll know what to bring and read before day one. <span class="ph">[ID, USI and LLN requirements]</span></p>
+      </div></li>
+      <li class="step"><div>
+        <h3>Train in person</h3>
+        <p>Real scenarios: control room, screening, defensive techniques, emergencies. Practise until it holds under pressure.</p>
+      </div></li>
+      <li class="step"><div>
+        <h3>Be assessed against the standard</h3>
+        <p>You pass when you can show you can do it. No free passes.</p>
+      </div></li>
+      <li class="step"><div>
+        <h3>Get licensed, keep improving</h3>
+        <p>We send your declaration of training to the regulator (LRD) and guide your licence application. Then we introduce you to partner employers <span class="ph">[confirm arrangement]</span>.</p>
+      </div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Make an enquiry</h2>
+      <p style="margin-top:1.25rem;color:var(--steel);font-size:1.15rem">Tell us what you need. We reply within <span class="ph">[one business day]</span>.</p>
+      <dl class="details">
+        <div><dt>Phone</dt><dd><a href="tel:[+61400000000]"><span class="ph">[04XX XXX XXX]</span></a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:[email@your-domain.com.au]"><span class="ph">[email@your-domain.com.au]</span></a></dd></div>
+        <div><dt>Location</dt><dd><span class="ph">[Street address, Suburb]</span>, Victoria</dd></div>
+        <div><dt>Hours</dt><dd><span class="ph">[Mon to Fri, 0800 to 1700]</span></dd></div>
+      </dl>
+    </div>
+
+    <!-- FORM_ENDPOINT: paste your form service URL (Formspree, Basin, Netlify, your own) into data-endpoint below. -->
+    <form id="enquiry" novalidate data-endpoint="">
+      <fieldset>
+        <legend>I'm enquiring as</legend>
+        <div class="radios">
+          <label><input type="radio" name="enquirer" value="Individual" checked> An individual</label>
+          <label><input type="radio" name="enquirer" value="Business, venue or event"> A business, venue or event</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="f-name">Full name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+        <span class="err" id="e-name"></span>
+      </div>
+      <div class="field">
+        <label for="f-org">Organisation <span class="opt">(optional)</span></label>
+        <input id="f-org" name="organisation" type="text" autocomplete="organization">
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+        <span class="err" id="e-email"></span>
+      </div>
+      <div class="field">
+        <label for="f-phone">Phone <span class="opt">(optional)</span></label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+      </div>
+      <div class="field field-full">
+        <label for="f-interest">What's this about?</label>
+        <select id="f-interest" name="interest" required aria-describedby="e-interest">
+          <option value="">Choose one</option>
+          <optgroup label="Courses">
+            <option>Certificate II in Security Operations</option>
+            <option>Certificate III in Security Operations</option>
+            <option>LRD approved firearm safety courses</option>
+            <option>Group and workplace training</option>
+          </optgroup>
+          <optgroup label="Security services and consultancy">
+            <option>Security services and consultancy</option>
+            <option>Executive Protection</option>
+            <option>Armed Protective Services</option>
+            <option>Physical Site Penetration Testing</option>
+            <option>Risk and Threat Assessment</option>
+            <option>Security Consultancy</option>
+            <option>Security Planning and Design</option>
+          </optgroup>
+          <option>Something else</option>
+        </select>
+        <span class="err" id="e-interest"></span>
+      </div>
+      <div class="field field-full">
+        <label for="f-msg">Your message</label>
+        <textarea id="f-msg" name="message" required aria-describedby="e-msg"></textarea>
+        <span class="err" id="e-msg"></span>
+      </div>
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+
+      <div class="form-foot">
+        <button class="btn" type="submit">Send enquiry</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-mark"><img src="assets/langdon-mark.png" alt="" width="269" height="270" data-standin="standin-mark" onerror="LG.swap(this)"></div>
+        <p style="margin-top:1.5rem;color:var(--silver)">Langdon Security Strategies and Training</p>
+        <p class="caps" style="margin-top:.6rem;font-size:.68rem">People | Preparation | Protection</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Site</h2>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="index.html#standard">The standard</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#contact">Make an enquiry</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Registration</h2>
+        <div class="legal">
+          <p>ABN <span class="ph">[00 000 000 000]</span></p>
+          <p>Private Security Business Licence No. <span class="ph">[000-000-00S]</span></p>
+          <p>RTO <span class="ph">[number, or partner RTO name and number]</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Langdon Security Strategies and Training. <span class="ph">[Suburb]</span>, Victoria, Australia.</p>
+      <p><a href="#[privacy-policy]">Privacy</a> &nbsp; <a href="#[terms]">Terms</a></p>
+    </div>
+  </div>
+</footer>
+
+<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
